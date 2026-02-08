@@ -1,0 +1,13 @@
+name = "copy-trade-intel"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+workers_dev = true
+
+[vars]
+PAYMENT_ADDRESS = "SPKH9AWG0ENZ87J1X0PBD4HETP22G8W22AFNVF8K"
+PRICE_STX = "10000"
+PRICE_SBTC = "10"
+
+[[kv_namespaces]]
+binding = "WHALES"
+id = "cdd83160d6584651935331f74569cb8a"
